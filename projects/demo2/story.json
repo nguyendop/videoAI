@@ -1,0 +1,15 @@
+{"title":"Chú bé và chim vàng","voice":"vi-VN-HoaiMyNeural","rate":"+0%",
+"description":"Một câu chuyện nhỏ về lòng tốt.","hashtags":["kechuyen","truyenthieunhi"],
+"image":{"provider":"horde","seed":42},
+"bible":{
+ "style":"soft watercolor children's book illustration, warm palette, consistent character design",
+ "setting":"rural Vietnamese village, bamboo, rice fields, thatched houses",
+ "characters":{
+  "boy":{"name":"Cu Tí","look":"8-year-old Vietnamese boy, short black hair, brown shirt, rolled-up trousers, barefoot"},
+  "bird":{"name":"Chim vàng","look":"small glowing golden songbird with long tail feathers"},
+  "buffalo":"gentle grey water buffalo with curved horns"}},
+"scenes":[
+{"text":"Ở một làng nhỏ, có cậu bé ngày nào cũng ra đồng chăn trâu. Cậu nghèo, nhưng rất tốt bụng.","mood":"calm","shot":"wide","chars":["boy","buffalo"],"imagePrompt":"a boy leading a water buffalo along a rice field path at morning"},
+{"text":"Một đêm nọ, cậu nghe tiếng chim kêu trong rừng. Chú chim vàng đang mắc kẹt giữa bụi gai.","mood":"tense","shot":"medium","chars":["boy","bird"],"imagePrompt":"a golden bird trapped in thorny bushes in a dark forest at night, boy discovering it with a lantern"},
+{"text":"Cậu nhẹ nhàng gỡ từng cành gai. Từ hôm ấy, chim vàng luôn hót bên cậu. Lòng tốt không bao giờ mất đi.","mood":"hope","shot":"close","chars":["boy","bird"],"imagePrompt":"the boy smiling with the golden bird perched on his hand at sunset by a river"}
+]}

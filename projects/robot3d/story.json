@@ -1,0 +1,6 @@
+{"title":"Chú robot biết nói","voice":"vi-VN-HoaiMyNeural","rate":"+0%",
+"description":"Thử nghiệm cảnh 3D trong nhà máy video.","hashtags":["3d","thunghiem"],
+"scenes":[
+{"text":"Xin chào, mình là chú robot nhỏ. Hôm nay mình đến để chào các bạn.","mood":"hope","scene3d":{"model":"models/RobotExpressive.glb","anim":"Wave","camera":"push","bg":"#27406b"}},
+{"text":"Nhưng chào xong rồi, mình còn muốn nhảy một điệu thật vui nữa.","mood":"warm","scene3d":{"model":"models/RobotExpressive.glb","anim":"Dance","camera":"orbit","bg":"#5b2a4e"}}
+]}

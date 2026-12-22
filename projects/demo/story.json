@@ -1,0 +1,7 @@
+{"title":"Chú bé và chim vàng","voice":"vi-VN-HoaiMyNeural","rate":"+0%",
+"description":"Một câu chuyện nhỏ về lòng tốt.","hashtags":["kechuyen","truyenthieunhi"],
+"scenes":[
+{"text":"Ở một làng nhỏ, có cậu bé ngày nào cũng ra đồng chăn trâu. Cậu nghèo, nhưng rất tốt bụng.","mood":"calm","art":{"setting":"village","time":"day","chars":["boy","buffalo"]}},
+{"text":"Một đêm nọ, cậu nghe tiếng chim kêu trong rừng. Chú chim vàng đang mắc kẹt giữa bụi gai.","mood":"tense","art":{"setting":"forest","time":"night","chars":["boy","bird"]}},
+{"text":"Cậu nhẹ nhàng gỡ từng cành gai. Từ hôm ấy, chim vàng luôn hót bên cậu. Lòng tốt không bao giờ mất đi.","mood":"hope","art":{"setting":"river","time":"dusk","chars":["boy","bird"]}}
+]}

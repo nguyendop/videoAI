@@ -1,0 +1,7 @@
+node_modules/
+out/
+.claude/
+Claude outputs/
+backup-truoc-nang-cap/
+.env*
+*.log
